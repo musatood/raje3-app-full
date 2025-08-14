@@ -1,0 +1,10 @@
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+
+// https://vitejs.dev/config/
+export default defineConfig({
+  plugins: [react()],
+  // هذا هو المسار الأساسي (base path) لمشروعك عند نشره على GitHub Pages.
+  // يجب أن يكون اسم مستودعك بالضبط متبوعاً بشرطة مائلة في النهاية.
+  base: '/raje3-app-full/', // <--- تأكد من تعديل هذا السطر باسم مستودعك!
+})
